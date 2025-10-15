@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../DaVincNetApi/.idea/DaVincNetApi.iml" filepath="$PROJECT_DIR$/../DaVincNetApi/.idea/DaVincNetApi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../Trabalho/SEB.ADMIN/.idea/SEB.ADMIN.iml" filepath="$PROJECT_DIR$/../../Trabalho/SEB.ADMIN/.idea/SEB.ADMIN.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/davinci-teste.iml" filepath="$PROJECT_DIR$/.idea/davinci-teste.iml" />
+    </modules>
+  </component>
+</project>
