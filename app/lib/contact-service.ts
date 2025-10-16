@@ -8,7 +8,7 @@ import {
   PaginatedResponse,
   PaginationFilter
 } from '../types/contact';
-import { logger } from './logger';
+// import { logger } from './logger';
 
 const API_BASE_URL = 'http://localhost:5115/api/contacts';
 
@@ -86,9 +86,9 @@ class ContactServiceClass {
 
       const response = await api.delete(`/${id}`);
 
-      if (response.data.success) {
-        logger.logContactDeletion(id, contactName);
-      }
+      // if (response.data.success) {
+      //   logger.logContactDeletion(id, contactName);
+      // }
 
       return response.data;
     } catch (error) {

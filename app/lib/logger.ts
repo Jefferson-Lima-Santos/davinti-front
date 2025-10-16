@@ -1,16 +1,16 @@
-import fs from 'fs';
-import path from 'path';
+// import fs from 'fs';
+// import path from 'path';
 
 class Logger {
-  private logFilePath: string;
+  // private logFilePath: string;
 
   constructor() {
-    const logsDir = path.join(process.cwd(), 'logs');
-    if (!fs.existsSync(logsDir)) {
-      fs.mkdirSync(logsDir, { recursive: true });
-    }
-
-    this.logFilePath = path.join(logsDir, 'contacts.log');
+    // const logsDir = path.join(process.cwd(), 'logs');
+    // if (!fs.existsSync(logsDir)) {
+    //   fs.mkdirSync(logsDir, { recursive: true });
+    // }
+    //
+    // this.logFilePath = path.join(logsDir, 'contacts.log');
   }
 
   private formatTimestamp(): string {
